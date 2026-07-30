@@ -1,0 +1,62 @@
+[
+    {
+        "product_id": 101,
+        "name": "Laptop",
+        "price": 900.0,
+        "quantity": 1
+    },
+    {
+        "product_id": 102,
+        "name": "Keyboard",
+        "price": 600.0,
+        "quantity": 5
+    },
+    {
+        "product_id": 103,
+        "name": "Mouse",
+        "price": 500.0,
+        "quantity": 10
+    },
+    {
+        "product_id": 104,
+        "name": "monitor",
+        "price": 7000.0,
+        "quantity": 2
+    },
+    {
+        "product_id": 105,
+        "name": "USB Pendrive 64KB",
+        "price": 699.0,
+        "quantity": 80
+    },
+    {
+        "product_id": 106,
+        "name": "External HDD 1TB",
+        "price": 4499.0,
+        "quantity": 20
+    },
+    {
+        "product_id": 107,
+        "name": "Webcam HD",
+        "price": 1999.0,
+        "quantity": 19
+    },
+    {
+        "product_id": 108,
+        "name": "Bluetooth Speaker",
+        "price": 2499.0,
+        "quantity": 12
+    },
+    {
+        "product_id": 109,
+        "name": "WiFi Router",
+        "price": 3499.0,
+        "quantity": 8
+    },
+    {
+        "product_id": 110,
+        "name": "Printer",
+        "price": 8999.0,
+        "quantity": 8
+    }
+]
